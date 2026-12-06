@@ -10,6 +10,10 @@ PolySpin is a 3D shadow puzzle game for mobile. I designed and built it as a sol
 
 <img src="images/01-gameplay-meadow-day.jpg" width="100%" alt="Gameplay in the Meadow">
 
+## Watch it in action
+
+https://github.com/user-attachments/assets/cd65a292-2fc1-4412-b4b2-c182bfcb958a
+
 ## How to play
 
 Above a stone pedestal floats a cloud of broken shards, and a light casts their shadow onto a frame. The shards are split into color groups. Drag a group with your finger to rotate it a full 360°, and line up every group so the scattered shadow comes together into the silhouette of an animal.
